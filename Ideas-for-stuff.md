@@ -36,9 +36,9 @@
 
 14. day of year
 
-15. <true>
+15. \<true\>
 
-16. <false>
+16. \<false\>
 
 17. [] ≠ []
 
