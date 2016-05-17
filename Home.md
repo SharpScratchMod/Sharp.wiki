@@ -1,1 +1,1 @@
-Welcome to the scratch-flash wiki!
+Welcome to the Sharp wiki!
