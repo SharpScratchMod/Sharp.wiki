@@ -3,7 +3,7 @@
 
 2. add a context menu to change a variable type from global to local - https://scratch.mit.edu/discuss/topic/195211/
 
-3. mark “without screen refresh” custom blocks with a different color (or a rabbit icon) - rabbit - https://scratch.mit.edu/discuss/topic/195211/
+3. **added rabbit icon** mark “without screen refresh” custom blocks with a different color (or a rabbit icon) - rabbit - https://scratch.mit.edu/discuss/topic/195211/
 
 4. **added as hack mode** add a mode that allows to make hacked blocks - https://scratch.mit.edu/discuss/topic/195211/
 
