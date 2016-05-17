@@ -1,5 +1,5 @@
 # Features
-1. give local and global variables a slightly different color in the editor - https://scratch.mit.edu/discuss/topic/195211/
+1. **appends [LOCAL]** give local and global variables a slightly different color in the editor - https://scratch.mit.edu/discuss/topic/195211/
 
 2. add a context menu to change a variable type from global to local - https://scratch.mit.edu/discuss/topic/195211/
 
