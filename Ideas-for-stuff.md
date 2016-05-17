@@ -5,7 +5,7 @@
 
 3. mark “without screen refresh” custom blocks with a different color (or a rabbit icon) - rabbit - https://scratch.mit.edu/discuss/topic/195211/
 
-4. add a mode that allows to make hacked blocks - hacked block builder (based on proc spec editor) - https://scratch.mit.edu/discuss/topic/195211/
+4. **added as hack mode** add a mode that allows to make hacked blocks - https://scratch.mit.edu/discuss/topic/195211/
 
 # Blocks
 1. previous costume
