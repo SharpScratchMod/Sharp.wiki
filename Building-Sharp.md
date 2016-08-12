@@ -87,4 +87,7 @@ if the error looks something like this:
     
     Total time: 1 mins 57.161 secs
 
-you should fix your code
+you should fix your code  
+  
+## Alternatives  
+You can run the `build.bat` file to build it immediately.
