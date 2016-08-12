@@ -90,4 +90,4 @@ if the error looks something like this:
 you should fix your code  
   
 ## Alternatives  
-You can run the `build.bat` file to build it immediately.
+You can run the `build.bat` file to build it immediately. Only works for Windows
