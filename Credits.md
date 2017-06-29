@@ -1,8 +1,10 @@
 # Sharp members
-## DrKat123
+## algmwc5
 Ranks: **Developer, Owner**
 
 GitHub Teams: _Developer, Website Developer, Project owners_
+
+Old username: DrKat123
 
 ## Mrcomputer1
 Ranks: **Developer, Owner**
